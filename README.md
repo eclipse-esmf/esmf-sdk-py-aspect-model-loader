@@ -25,8 +25,8 @@ integrate with the Semantic Aspect Meta Model, e.g., Solution Developers, Domain
 
 At its core are components which help to work with the Semantic Aspect Meta Model (SAMM).
 
-This repository contains a detailed developer documentation written in AsciiDoc. The source files (AsciiDoc) are 
-[python-sdk-guide](documentation/python-sdk-guide) and are built using [Antora](https://antora.org/) 
+This repository contains a detailed developer documentation written in AsciiDoc. The source files (AsciiDoc) are
+[python-sdk-guide](documentation/python-sdk-guide) and are built using [Antora](https://antora.org/)
 which generates the documentation as HTML files.
 
 ## Getting help
@@ -69,7 +69,7 @@ generated source code artifacts. Any form of source code generator will use the 
 
 ## Version Handling
 
-The aspect meta model loader work with the SAMM versions specified in the [download_samm_release.py](core/esmf-aspect-meta-model-python/scripts/samm/download_samm_release.py). 
+The aspect meta model loader work with the SAMM versions specified in the [download_samm_release.py](core/esmf-aspect-meta-model-python/scripts/samm/download_samm_release.py).
 This version will be used for deployment.
 
 As SAMM evolves over time, the Aspect Meta Model Loader should also adapt and evolve accordingly.
@@ -89,7 +89,7 @@ For the SAMM, semantic versioning (`major.minor.micro`) is applied with the foll
 * Backwards compatible new features increase the `minor` part
 * Changes to existing features or bug fixes increase the `micro` part
 
-A new SAMM version always comprises new releases of the aspect meta model loader that depend on the SAMM, 
+A new SAMM version always comprises new releases of the aspect meta model loader that depend on the SAMM,
 and new releases of aspect meta model loader may be crafted that are built on the existing SAMM version.
 
 ## About
