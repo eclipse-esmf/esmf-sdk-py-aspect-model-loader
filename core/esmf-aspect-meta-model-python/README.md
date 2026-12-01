@@ -15,7 +15,7 @@ Characteristic class is represented by an interface with a corresponding impleme
 
 ## Set Up
 
-Before getting started to use the `esmf-aspect-model-loader` library you need to apply some set up
+Before getting started to use the `esmf-aspect-model-loader` library you need to apply some setup
 actions:
 
 Required
@@ -36,7 +36,7 @@ uv --version
 ### Install project dependencies
 
 uv provides convenient functionality for working with dependencies in the project. To automatically
-create a virtual environment and install all the necessary libraries, just run one command:
+create a virtual environment and install all necessary libraries, just run one command:
 
 ```console
 uv sync
@@ -114,7 +114,7 @@ model_elements = samm_graph.load_model_elements()
 
 ## SAMM Units
 
-SAMMUnitsGraph is a class contains functions for accessing units of measurement.
+SAMMUnitsGraph is a class containing functions for accessing units of measurement.
 ```python
 from esmf_aspect_meta_model_python.samm_meta_model import SammUnitsGraph
 
@@ -140,7 +140,7 @@ units.print_info(volt_info)
 
 ## SAMM CLI wrapper class
 
-The SAMM CLI is a command line tool provided number of functions for working with Aspect Models.
+The SAMM CLI is a command line tool providing a number of functions for working with Aspect Models.
 
 More detailed information about SAMM CLI functionality can be found in the [SAMM CLI
 documentation](https://eclipse-esmf.github.io/esmf-developer-guide/tooling-guide/samm-cli.html).
@@ -195,7 +195,7 @@ All scripts run like a uv command. uv is available from the folder where
 ## tox
 
 `tox` is used for the tests automation purpose. There are two environments with different purposes
-and tests can be running with `tox`:
+and tests can be run via `tox`:
 - pep8: static code checks (PEP8 style) with MyPy and Black
 - py311, py312, py313 and py314: unit and integration tests
 
