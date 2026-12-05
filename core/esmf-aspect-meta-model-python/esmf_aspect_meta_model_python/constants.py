@@ -11,7 +11,7 @@
 
 
 SAMM_VERSION = "2.2.0"
-JAVA_CLI_VERSION = "2.15.1"
+JAVA_CLI_VERSION = "2.16.3"
 
 SAMM_NAMESPACE_PREFIX = "samm"
 SAMM_ORG_IDENTIFIER = "org.eclipse.esmf.samm"
