@@ -57,14 +57,8 @@ def _get_temp_file_name(temp_output_dir: str, name: str, suffix: str):
 class TestSammCliIntegration:
     """Integration tests for SAMM CLI transformations."""
 
-    def __init__(self):
-        pass
-
     class TestPrettyPrint:
         """Test pretty-printing functionality."""
-
-        def __init__(self):
-            pass
 
         def test_file_output(self, samm_cli, file_path, temp_output_dir):
             """Test pretty-printing to a file."""
@@ -111,6 +105,20 @@ class TestSammCliIntegration:
         assert "testProperty" in df.columns
         assert "testComplexProperty__entityProperty1" in df.columns
         assert "testComplexProperty__entityProperty2" in df.columns
+
+    def test_to_protobuf(self, samm_cli, file_path, temp_output_dir):
+        """Test generating a Protocol Buffers schema."""
+        output_file = _get_temp_file_name(temp_output_dir, "schema", ".proto")
+
+        samm_cli.to_protobuf(file_path, output=output_file)
+
+        assert os.path.exists(output_file)
+        with open(output_file, "r") as f:
+            content = f.read()
+            assert 'syntax = "proto3";' in content
+            assert "message SampleAspect" in content
+            assert "string testProperty = 1;" in content
+            assert "TestEntity testComplexProperty = 2;" in content
 
     def test_to_schema(self, samm_cli, file_path, temp_output_dir):
         """Test generating JSON schema."""

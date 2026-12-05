@@ -214,6 +214,17 @@ class SammCli:
         """
         return self._call_function(SAMMCLICommands.TO_PARQUET, path_to_model, *args, capture=capture, **kwargs)
 
+    def to_protobuf(self, path_to_model, *args, capture=False, **kwargs):
+        """Generate a Protocol Buffers message schema for an Aspect Model.
+
+        param path_to_model: local path to the aspect model file (*.ttl) or an element URN
+        possible arguments:
+            - output, o: output file path (default: stdout)
+            - models_root: model root directory for resolving model references
+            - custom_resolver: use an external resolver for the resolution of the model elements
+        """
+        return self._call_function(SAMMCLICommands.TO_PROTOBUF, path_to_model, *args, capture=capture, **kwargs)
+
     def to_html(self, path_to_model, *args, capture=False, **kwargs):
         """Generate HTML documentation for an Aspect Model.
 
